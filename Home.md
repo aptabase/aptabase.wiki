@@ -1,1 +1,3 @@
-Welcome to the aptabase wiki!
+Welcome to the Aptabase wiki!
+
+- [How to Self Host Aptabase](https://github.com/aptabase/aptabase/wiki/How-to-Self-Host-Aptabase)
