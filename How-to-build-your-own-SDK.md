@@ -33,10 +33,11 @@ To send events to Aptabase, you need to make a POST request to the `{host}/api/v
 ]
 ```
 
-:bell: **Notes**
+> [!TIP]
+> - `systemProps`: These properties are usually automatically detected by the SDK and include information about the system, locale, OS, device model, and app version.
+> - `props`: These are defined and input by the SDK consumer to capture event-specific data.
 
-- `systemProps`: These properties are usually automatically detected by the SDK and include information about the system, locale, OS, device model, and app version.
-- `props`: These are defined and input by the SDK consumer to capture event-specific data.
+
 
 ## Implementation Steps
 
@@ -82,9 +83,9 @@ const response = await fetch(opts.apiUrl, {
     });
 ```
 
-:bell: **Notes**
-- Make sure to include the `App-Key` http header.
-- Let the application continue running even if a tracking request fails (log errors without raising them).
+> [!TIP]
+> - Make sure to include the `App-Key` http header.
+> - Let the application continue running even if a tracking request fails (log errors without raising them).
 
 #### 4. Implement In-Memory Queue
 🏣 You can use an in-memory queue to store events and try to send them periodically, ensuring event delivery even if the device is offline.
