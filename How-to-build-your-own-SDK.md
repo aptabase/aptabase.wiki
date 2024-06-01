@@ -88,7 +88,7 @@ const response = await fetch(opts.apiUrl, {
 > - Let the application continue running even if a tracking request fails (log errors without raising them).
 
 #### 4. Implement In-Memory Queue
-🏣 You can use an in-memory queue to store events and try to send them periodically, ensuring event delivery even if the device is offline.
+📫 You can use an in-memory queue to store events and try to send them periodically, ensuring event delivery even if the device is offline.
 
 #### 5. 🚀🚀🚀
 ---
