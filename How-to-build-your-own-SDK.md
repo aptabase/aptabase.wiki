@@ -95,7 +95,7 @@ const response = await fetch(opts.apiUrl, {
 ### Example
 
 ```
-curl -X POST https://us.aptabase.com/api/v0/events \
+curl -X POST https://eu.aptabase.com/api/v0/events \
   -H "Content-Type: application/json" \
   -H "App-Key: A-EU-00000000" \
   -d '[
